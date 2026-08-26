@@ -7,15 +7,22 @@
 
 using namespace std;
 
-#define FAST_IO ios_base::sync_with_stdio(false); cin.tie(NULL);
-
 struct Student {
     int id;
     int grade;
 };
 
+class Solution {
+public:
+    // TODO: Implement stable Insertion Sort in ascending order by grade
+    vector<Student> sortStudentsByGrade(vector<Student>& students) {
+        // Implementation goes here
+        return students;
+    }
+};
+
 int main() {
-    FAST_IO;
+    // TODO: Instantiate Solution and test with sample Student vectors
 
     return 0;
 }

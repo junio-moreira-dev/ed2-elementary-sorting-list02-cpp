@@ -7,10 +7,17 @@
 
 using namespace std;
 
-#define FAST_IO ios_base::sync_with_stdio(false); cin.tie(NULL);
+class Solution {
+public:
+    // TODO: Return true if array is sorted non-decreasingly, false otherwise
+    bool isSorted(const vector<int>& nums) {
+        // Implementation goes here
+        return true;
+    }
+};
 
 int main() {
-    FAST_IO;
+    // TODO: Instantiate Solution and test with sample vectors
 
     return 0;
 }

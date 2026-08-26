@@ -4,13 +4,23 @@
 
 #include <iostream>
 #include <vector>
+#include <utility>
 
 using namespace std;
 
-#define FAST_IO ios_base::sync_with_stdio(false); cin.tie(NULL);
+typedef long long ll;
+
+class Solution {
+public:
+    // TODO: Sort tasks in ascending order via Selection Sort and return {sortedDurations, totalCompletionTime}
+    pair<vector<int>, ll> minTotalCompletionTime(vector<int>& durations) {
+        // Implementation goes here
+        return {durations, 0};
+    }
+};
 
 int main() {
-    FAST_IO;
+    // TODO: Instantiate Solution and test with sample duration vectors
 
     return 0;
 }

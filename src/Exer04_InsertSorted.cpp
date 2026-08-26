@@ -7,10 +7,17 @@
 
 using namespace std;
 
-#define FAST_IO ios_base::sync_with_stdio(false); cin.tie(NULL);
+class Solution {
+public:
+    // TODO: Insert target into sorted array nums maintaining ascending order via shifts
+    vector<int> insertSorted(vector<int>& nums, int target) {
+        // Implementation goes here
+        return nums;
+    }
+};
 
 int main() {
-    FAST_IO;
+    // TODO: Instantiate Solution and test with sample vectors and targets
 
     return 0;
 }
