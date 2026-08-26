@@ -35,34 +35,19 @@ typedef vector< ii > vii;
 #define S second
 #define PI 2*acos(0)
 
-// Helper function to print vectors in terminal
-void printVector(const vector<int>& v) {
-    for (size_t i = 0; i < v.size(); i++) {
-        cout << v[i] << (i + 1 == v.size() ? "" : " ");
-    }
-    cout << "\n";
-}
+//
+// Created by Junio Moreira on 26/08/26.
+//
 
-// 1. PURE LOGIC
-int find_median(vector<int> array, int n) {
-    // TODO: Sort array using Insertion Sort and return element at index (n - 1) / 2
-    return 0;
-}
+#include <iostream>
+#include <vector>
 
-// 2. ONLINE JUDGE ADAPTER
-void onlineJudge() {
-    // TODO: Read inputs and invoke the solution for the online judge
-}
+using namespace std;
 
-// 3. LOCAL TESTS
-void runLocalTests() {
-    // TODO: Implement assertions and local test cases
-}
+#define FAST_IO ios_base::sync_with_stdio(false); cin.tie(NULL);
 
 int main() {
-    IOFAST();
-    runLocalTests();  // <- local testing mode
-    // onlineJudge(); // <- online judge mode
+    FAST_IO;
 
     return 0;
 }
