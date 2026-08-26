@@ -14,8 +14,15 @@ struct Student {
     int grade;
 };
 
+// TODO: Implement stable Insertion Sort in ascending order by grade[cite: 1]
+void insertion_sort_students(vector<Student>& arr) {
+    // Implementation goes here
+}
+
 int main() {
     FAST_IO;
+
+    // TODO: Read N students, sort stably with insertion_sort_students, print results[cite: 1]
 
     return 0;
 }
