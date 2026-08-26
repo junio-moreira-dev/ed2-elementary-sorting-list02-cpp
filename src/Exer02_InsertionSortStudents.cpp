@@ -14,15 +14,37 @@ struct Student {
     int grade;
 };
 
-// TODO: Implement stable Insertion Sort in ascending order by grade[cite: 1]
 void insertion_sort_students(vector<Student>& arr) {
-    // Implementation goes here
+    int n = arr.size();
+    for (int i = 1; i < n; ++i) {
+        Student key = arr[i];
+        int j = i - 1;
+
+        // Condicao estrita '>' garante a estabilidade do algoritmo
+        while (j >= 0 && arr[j].grade > key.grade) {
+            arr[j + 1] = arr[j];
+            j--;
+        }
+        arr[j + 1] = key;
+    }
 }
 
 int main() {
     FAST_IO;
 
-    // TODO: Read N students, sort stably with insertion_sort_students, print results[cite: 1]
+    int n;
+    while (cin >> n) {
+        vector<Student> arr(n);
+        for (int i = 0; i < n; ++i) {
+            cin >> arr[i].id >> arr[i].grade;
+        }
+
+        insertion_sort_students(arr);
+
+        for (int i = 0; i < n; ++i) {
+            cout << arr[i].id << " " << arr[i].grade << '\n';
+        }
+    }
 
     return 0;
 }

@@ -9,16 +9,32 @@ using namespace std;
 
 #define FAST_IO ios_base::sync_with_stdio(false); cin.tie(NULL);
 
-// TODO: Implement early-return check to determine if array is sorted non-decreasingly[cite: 1]
 bool is_sorted(const vector<int>& arr) {
-    // Implementation goes here
+    int n = arr.size();
+    for (int i = 0; i < n - 1; ++i) {
+        if (arr[i] > arr[i + 1]) {
+            return false;
+        }
+    }
     return true;
 }
 
 int main() {
     FAST_IO;
 
-    // TODO: Read N and array, check if sorted, print "SORTED" or "UNSORTED"[cite: 1]
+    int n;
+    while (cin >> n) {
+        vector<int> arr(n);
+        for (int i = 0; i < n; ++i) {
+            cin >> arr[i];
+        }
+
+        if (is_sorted(arr)) {
+            cout << "SORTED\n";
+        } else {
+            cout << "UNSORTED\n";
+        }
+    }
 
     return 0;
 }
