@@ -12,15 +12,49 @@ typedef long long ll;
 
 class Solution {
 public:
-    // TODO: Sort tasks in ascending order via Selection Sort and return {sortedDurations, totalCompletionTime}
     pair<vector<int>, ll> minTotalCompletionTime(vector<int>& durations) {
-        // Implementation goes here
-        return {durations, 0};
+        int n = durations.size();
+
+        for (int i = 0; i < n - 1; ++i) {
+            int minIdx = i;
+            for (int j = i + 1; j < n; ++j) {
+                if (durations[j] < durations[minIdx]) {
+                    minIdx = j;
+                }
+            }
+            if (minIdx != i) {
+                int temp = durations[i];
+                durations[i] = durations[minIdx];
+                durations[minIdx] = temp;
+            }
+        }
+
+        ll totalTime = 0;
+        ll currentPrefixSum = 0;
+
+        for (int i = 0; i < n; ++i) {
+            currentPrefixSum += durations[i];
+            totalTime += currentPrefixSum;
+        }
+
+        return {durations, totalTime};
     }
 };
 
 int main() {
-    // TODO: Instantiate Solution and test with sample duration vectors
+    Solution solver;
+
+    vector<int> d1 = {5, 2, 8};
+    auto res1 = solver.minTotalCompletionTime(d1);
+    cout << "Sorted 1: ";
+    for (int v : res1.first) cout << v << " ";
+    cout << "\nTotal Completion Time 1: " << res1.second << "\n\n";
+
+    vector<int> d2 = {4, 1, 3, 2};
+    auto res2 = solver.minTotalCompletionTime(d2);
+    cout << "Sorted 2: ";
+    for (int v : res2.first) cout << v << " ";
+    cout << "\nTotal Completion Time 2: " << res2.second << "\n";
 
     return 0;
 }

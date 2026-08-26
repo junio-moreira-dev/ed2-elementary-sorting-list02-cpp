@@ -14,15 +14,38 @@ struct Student {
 
 class Solution {
 public:
-    // TODO: Implement stable Insertion Sort in ascending order by grade
     vector<Student> sortStudentsByGrade(vector<Student>& students) {
-        // Implementation goes here
+        int n = students.size();
+        for (int i = 1; i < n; ++i) {
+            Student key = students[i];
+            int j = i - 1;
+
+            while (j >= 0 && students[j].grade > key.grade) {
+                students[j + 1] = students[j];
+                j--;
+            }
+            students[j + 1] = key;
+        }
         return students;
     }
 };
 
 int main() {
-    // TODO: Instantiate Solution and test with sample Student vectors
+    Solution solver;
+
+    vector<Student> students = {
+        {101, 80},
+        {102, 60},
+        {103, 80},
+        {104, 50}
+    };
+
+    auto sortedStudents = solver.sortStudentsByGrade(students);
+
+    cout << "Sorted students (Stable):\n";
+    for (const auto& s : sortedStudents) {
+        cout << s.id << " " << s.grade << "\n";
+    }
 
     return 0;
 }
