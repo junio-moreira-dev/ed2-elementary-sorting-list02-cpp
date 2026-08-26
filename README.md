@@ -13,16 +13,16 @@ Practice exercises for **Data Structures II** — Applications of sorting algori
 
 ```
 ed2-sorting-applications-list02-cpp/
-├── CMakeLists.txt
-├── main.cpp
-├── README.md
-├── .gitignore
 └── src/
     ├── Exer01_IsSorted.cpp
     ├── Exer02_InsertionSortStableStudents.cpp
     ├── Exer03_InsertionSortMedian.cpp
     ├── Exer04_InsertSorted.cpp
     └── Exer05_SelectionSortTaskScheduling.cpp
+├── .gitignore
+├── CMakeLists.txt
+├── main.cpp
+└── README.md
 ```
 
 > **Note:** `main.cpp` at the project root is the default file created by CLion when the project is initialized. It is **not part of the exercises** — each `ExerNN_*.cpp` inside `src/` has its own `main()` and is registered as an independent executable in `CMakeLists.txt`.
